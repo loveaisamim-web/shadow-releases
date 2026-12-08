@@ -1,1 +1,15 @@
-{"apkSizeBytes":0,"apkSizeMB":"—","apkUrl":"https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk","notes":["Echoes of the Forgotten 0.1.1 — Phase 01 REPAIR: the menu buttons now work with finger taps on Android (touch-to-mouse fix), death plays its animation and freezes the player, settings no longer leak over the menu.","Movement is no longer stiff: all 12 traveller animations were re-keyed from LINEAR to smooth BEZIER curves, animation transitions now blend, and turning is smooth instead of snapping.","Visuals rebuilt: dark forest floor with real textures (was overexposed white), detailed wooden crate / stone ledge / lever / lantern / thorn / door props replace the plain code shapes, dust motes and fireflies, foreground branches for depth.","Level 01: push the box to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint lantern, death respawns at the checkpoint.","Touch controls with multi-touch (walk + jump together), Android Back pauses, English default with Bengali in Settings. No new chapters yet — Phase 01 only."],"releaseDate":"2026-12-08","versionCode":2,"versionName":"0.1.1"}
+{
+  "apkSizeBytes": 35562950,
+  "apkSizeMB": "33.9 MB",
+  "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk",
+  "notes": [
+    "Echoes of the Forgotten 0.1.1 \u2014 Phase 01 REPAIR: the menu buttons now work with finger taps on Android (touch-to-mouse fix), death plays its animation and freezes the player, settings no longer leak over the menu.",
+    "Movement is no longer stiff: all 12 traveller animations were re-keyed from LINEAR to smooth BEZIER curves, animation transitions now blend, and turning is smooth instead of snapping.",
+    "Visuals rebuilt: dark forest floor with real textures (was overexposed white), detailed wooden crate / stone ledge / lever / lantern / thorn / door props replace the plain code shapes, dust motes and fireflies, foreground branches for depth.",
+    "Level 01: push the box to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint lantern, death respawns at the checkpoint.",
+    "Touch controls with multi-touch (walk + jump together), Android Back pauses, English default with Bengali in Settings. No new chapters yet \u2014 Phase 01 only."
+  ],
+  "releaseDate": "2026-12-08",
+  "versionCode": 2,
+  "versionName": "0.1.1"
+}
