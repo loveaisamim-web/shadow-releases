@@ -4,6 +4,8 @@
   "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/shadow-release.apk",
   "notes": [
     "First playable release of Shadow \u2014 Chapter 1, Level 1: cross the dark jungle and reach the clock gate.",
+    "Fixed: PLAY now starts the game, touch controls work with two fingers at once, and the Back button pauses instead of closing the game.",
+    "Fixed: the spike jump is now possible, and the lever, crate and clock gate all work from start to finish.",
     "In-app update check: the game now checks for new versions on launch and offers a one-tap update.",
     "English by default, Bengali available in Settings."
   ],
