@@ -1,0 +1,13 @@
+{
+  "apkSizeBytes": 0,
+  "apkSizeMB": "\u2014",
+  "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/shadow-release.apk",
+  "notes": [
+    "First playable release of Shadow \u2014 Chapter 1, Level 1: cross the dark jungle and reach the clock gate.",
+    "In-app update check: the game now checks for new versions on launch and offers a one-tap update.",
+    "English by default, Bengali available in Settings."
+  ],
+  "releaseDate": "2026-12-08",
+  "versionCode": 1,
+  "versionName": "0.1.0"
+}
