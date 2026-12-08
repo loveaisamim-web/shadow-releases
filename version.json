@@ -1,15 +1,17 @@
 {
-  "apkSizeBytes": 28166066,
-  "apkSizeMB": "26.9 MB",
+  "apkSizeBytes": 0,
+  "apkSizeMB": "—",
   "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/shadow-release.apk",
   "notes": [
-    "First playable release of Shadow \u2014 Chapter 1, Level 1: cross the dark jungle and reach the clock gate.",
-    "Fixed: PLAY now starts the game, touch controls work with two fingers at once, and the Back button pauses instead of closing the game.",
-    "Fixed: the spike jump is now possible, and the lever, crate and clock gate all work from start to finish.",
-    "In-app update check: the game now checks for new versions on launch and offers a one-tap update.",
-    "English by default, Bengali available in Settings."
+    "Shadow 0.1.1 — LIMBO study update: god-ray light shafts, film vignette + grain, fallen-log jump lesson, brighter eye glow.",
+    "Fixed: buttons no longer overlap (measured from rendered frames), Settings panel fits, touch buttons stay visible, no empty screen after arranging buttons, no black screen.",
+    "Fixed: the girl is bigger with a glowing eye, rim light and flowing red scarf — she reads clearly in the dark, not a ghost.",
+    "Fixed: the intro is a proper cinematic — chapter title, big girl in moonlight, subtitle captions at the bottom, SKIP separate.",
+    "New: a branded Shadow title screen replaces the default Godot splash at launch.",
+    "Sound: wind + crickets now louder with a watchdog that restarts them, plus a clear chime when PLAY is pressed.",
+    "Level 1 still: lever, door, crate, spikes, clock gate. English by default, Bengali in Settings."
   ],
   "releaseDate": "2026-12-08",
-  "versionCode": 1,
-  "versionName": "0.1.0"
+  "versionCode": 2,
+  "versionName": "0.1.1"
 }
