@@ -1,1 +1,14 @@
-{"apkSizeBytes":0,"apkSizeMB":"—","apkUrl":"https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk","notes":["Echoes of the Forgotten 0.1.0 — Phase 01: one production-quality 3D traveller (rigged, animated in Blender, GLB) and one Silent Forest level.","Hybrid Cinematic 2.5D: 3D character and environment, monochrome grading, fog, moonlight. No placeholder character art as final.","Level 01: push the box to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint lantern, death respawns at the checkpoint.","Touch controls with multi-touch (walk + jump together), Android Back pauses, English default with Bengali in Settings."],"releaseDate":"2026-12-08","versionCode":1,"versionName":"0.1.0"}
+{
+  "apkSizeBytes": 28389695,
+  "apkSizeMB": "27.1 MB",
+  "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk",
+  "notes": [
+    "Echoes of the Forgotten 0.1.0 \u2014 Phase 01: one production-quality 3D traveller (rigged, animated in Blender, GLB) and one Silent Forest level.",
+    "Hybrid Cinematic 2.5D: 3D character and environment, monochrome grading, fog, moonlight. No placeholder character art as final.",
+    "Level 01: push the box to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint lantern, death respawns at the checkpoint.",
+    "Touch controls with multi-touch (walk + jump together), Android Back pauses, English default with Bengali in Settings."
+  ],
+  "releaseDate": "2026-12-08",
+  "versionCode": 1,
+  "versionName": "0.1.0"
+}
