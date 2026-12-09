@@ -1,12 +1,12 @@
 {
-  "apkSizeBytes": 0,
-  "apkSizeMB": "—",
+  "apkSizeBytes": 112795625,
+  "apkSizeMB": "107.6 MB",
   "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk",
   "notes": [
-    "Echoes of the Forgotten 0.2.0 — full 2D rebuild: the 3D traveller is replaced by an original 2D silhouette boy ('The Small Watcher', Concept 3), side profile, flipped horizontally for direction, never a back view. No lantern — only the distant light.",
+    "Echoes of the Forgotten 0.2.0 \u2014 full 2D rebuild: the 3D traveller is replaced by an original 2D silhouette boy ('The Small Watcher', Concept 3), side profile, flipped horizontally for direction, never a back view. No lantern \u2014 only the distant light.",
     "Level 01: push the crate to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint, death respawns at the checkpoint.",
     "Hand-crafted 2D forest with parallax depth, fog, dust motes, rain and light shafts (Godot engine particles/lighting; textures hand-crafted). Touch buttons by default, swipe controls in Settings, Android Back pauses, English default with Bengali in Settings.",
-    "Menu buttons work with finger taps. No new chapters yet — Phase 01, Level 01 only. Wind + crickets ambience and realistic sound effects; no music in this version."
+    "Menu buttons work with finger taps. No new chapters yet \u2014 Phase 01, Level 01 only. Wind + crickets ambience and realistic sound effects; no music in this version."
   ],
   "releaseDate": "2026-12-09",
   "versionCode": 3,
