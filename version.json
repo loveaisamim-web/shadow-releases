@@ -1,15 +1,14 @@
 {
-  "apkSizeBytes": 35562950,
-  "apkSizeMB": "33.9 MB",
+  "apkSizeBytes": 0,
+  "apkSizeMB": "—",
   "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk",
   "notes": [
-    "Echoes of the Forgotten 0.1.1 \u2014 Phase 01 REPAIR: the menu buttons now work with finger taps on Android (touch-to-mouse fix), death plays its animation and freezes the player, settings no longer leak over the menu.",
-    "Movement is no longer stiff: all 12 traveller animations were re-keyed from LINEAR to smooth BEZIER curves, animation transitions now blend, and turning is smooth instead of snapping.",
-    "Visuals rebuilt: dark forest floor with real textures (was overexposed white), detailed wooden crate / stone ledge / lever / lantern / thorn / door props replace the plain code shapes, dust motes and fireflies, foreground branches for depth.",
-    "Level 01: push the box to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint lantern, death respawns at the checkpoint.",
-    "Touch controls with multi-touch (walk + jump together), Android Back pauses, English default with Bengali in Settings. No new chapters yet \u2014 Phase 01 only."
+    "Echoes of the Forgotten 0.2.0 — full 2D rebuild: the 3D traveller is replaced by an original 2D silhouette boy ('The Small Watcher', Concept 3), side profile, flipped horizontally for direction, never a back view. No lantern — only the distant light.",
+    "Level 01: push the crate to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint, death respawns at the checkpoint.",
+    "Hand-crafted 2D forest with parallax depth, fog, dust motes, rain and light shafts (Godot engine particles/lighting; textures hand-crafted). Touch buttons by default, swipe controls in Settings, Android Back pauses, English default with Bengali in Settings.",
+    "Menu buttons work with finger taps. No new chapters yet — Phase 01, Level 01 only. Wind + crickets ambience and realistic sound effects; no music in this version."
   ],
-  "releaseDate": "2026-12-08",
-  "versionCode": 2,
-  "versionName": "0.1.1"
+  "releaseDate": "2026-12-09",
+  "versionCode": 3,
+  "versionName": "0.2.0"
 }
