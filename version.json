@@ -1,14 +1,1 @@
-{
-  "apkSizeBytes": 112795625,
-  "apkSizeMB": "107.6 MB",
-  "apkUrl": "https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk",
-  "notes": [
-    "Echoes of the Forgotten 0.2.0 \u2014 full 2D rebuild: the 3D traveller is replaced by an original 2D silhouette boy ('The Small Watcher', Concept 3), side profile, flipped horizontally for direction, never a back view. No lantern \u2014 only the distant light.",
-    "Level 01: push the crate to climb the ledge, pull the lever, jump the thorns, pass the stone door to the signal gate. Checkpoint, death respawns at the checkpoint.",
-    "Hand-crafted 2D forest with parallax depth, fog, dust motes, rain and light shafts (Godot engine particles/lighting; textures hand-crafted). Touch buttons by default, swipe controls in Settings, Android Back pauses, English default with Bengali in Settings.",
-    "Menu buttons work with finger taps. No new chapters yet \u2014 Phase 01, Level 01 only. Wind + crickets ambience and realistic sound effects; no music in this version."
-  ],
-  "releaseDate": "2026-12-09",
-  "versionCode": 3,
-  "versionName": "0.2.0"
-}
+{"apkSizeBytes":0,"apkSizeMB":"—","apkUrl":"https://github.com/loveaisamim-web/shadow-releases/releases/download/latest/echoes-release.apk","notes":["Echoes of the Forgotten 0.2.1 — full PASS 0-6 fix round after Samim played Level 01 on his real phone (menu -> intro -> gameplay -> WIN, end-to-end PASS). Final probe PASS 6: 38/38.","PASS 1 UI: real text everywhere (no raw keys), menu/settings centred, CLOSE always reachable, language toggle refreshes all labels, buttons >=96 px, USE glows gold near usable objects, pause has RESTART, swipe zone = half screen. Export filter fixed: no probe files ship.","PASS 2 Movement: run engages in 0.25 s (was 0.8 s), coyote + jump buffer 0.10 s, variable jump height, accel/decel, wall guard kills the snap-back, door sinks fully so the invisible wall before the gate is gone.","PASS 3 Character: real 8-frame awakening (no more frozen 45-degree pose), red scarf streams behind the running boy, faint rim light, push animation instead of running in place, no code-drawn art left in the character.","PASS 4 Graphics: 4 hand-crafted parallax layers, seams 0.0, checkerboard past the level end gone, bottom black band gone, menu subtitle readable, code-drawn sky/shadow replaced with real art.","PASS 5 Logic: New Game resets the checkpoint (L-01), checkpoints only move forward (L-02), USE shoves the crate and rattles the closed door, intro light now in-frame and brighter.","PASS 6 Polish: footsteps tied to real steps with pitch variation, seamless ambience loop, USE and WIN sounds, landing dust + screen shake, fades complete, quick title tap works.","Level 01 only, as before. No cinematic music yet. No real Android test of this build yet — install + play on the phone to confirm. Sound is verified by log only on this machine; first real listen must happen on the phone."],"releaseDate":"2026-12-09","versionCode":4,"versionName":"0.2.1"}
